@@ -1,4 +1,4 @@
-# AetherPlayer
+# AetherPlayer-wordpress
 [AetherPlayer项目](https://github.com/peinhu/AetherPlayer)的WordPress插件版。  
 **AetherPlayer**是一个类CD的轻量HTML5播放器，特别适合博客及个人站点使用。  
   
