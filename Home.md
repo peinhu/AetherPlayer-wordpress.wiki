@@ -5,6 +5,10 @@
 ![aetherplayer](http://2ndrenais.com/aetherplayer.png)   
 
 #用法
+**自动：**  
+在'插件'菜单中搜索'AetherPlayer'并安装
+
+**手动：**  
 1. 把整个项目文件夹上传至 `/wp-content/plugins/` 目录  
 2. 在WordPress的'插件'菜单中激活这个插件  
 3. 在'设置'菜单下的'AetherPlayer'子菜单中编辑播放列表  
